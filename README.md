@@ -1,5 +1,7 @@
 # `outrcore-mcp`
 
+<!-- mcp-name: io.github.outrcore/outrcore-mcp -->
+
 Official Model Context Protocol (MCP) server for **OutrCore Cloud** (`https://outrcore.com/cloud`) — strict Zero Data Retention inference with proprietary high-speed serving and deterministic parity.
 
 ## Models
