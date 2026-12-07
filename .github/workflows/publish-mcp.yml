@@ -1,0 +1,19 @@
+name: Publish to Official MCP Registry
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download mcp-publisher & publish via GitHub OIDC
+        run: |
+          URL=$(curl -sSf https://api.github.com/repos/modelcontextprotocol/registry/releases/latest | python3 -c "import sys,json; assets=json.load(sys.stdin)['assets']; print(next(a['browser_download_url'] for a in assets if a['name'].endswith('_linux_amd64.tar.gz')))")
+          curl -sSfL "$URL" -o mcp-publisher.tar.gz
+          tar -xzf mcp-publisher.tar.gz
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
