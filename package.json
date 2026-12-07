@@ -1,0 +1,24 @@
+{
+  "name": "outrcore-mcp",
+  "version": "0.1.0",
+  "description": "Official OutrCore MCP server — fast, strict Zero Data Retention inference for Qwen 3.8 27B, Ornith 1.5 35B-A3B, and Inkling 2 Mini (API key or x402 Base USDC).",
+  "type": "module",
+  "bin": {
+    "outrcore-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "outrcore",
+    "llm",
+    "qwen",
+    "zdr",
+    "x402",
+    "ai-agents"
+  ],
+  "homepage": "https://outrcore.com/cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

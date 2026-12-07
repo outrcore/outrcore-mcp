@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.outrcore/outrcore-mcp",
+  "description": "Official OutrCore MCP server — strict Zero Data Retention inference (Qwen 3.8 27B 262K ctx, Ornith 1.5, Inkling 2 Mini) via API key or x402 Base USDC.",
+  "repository": {
+    "url": "https://github.com/outrcore/outrcore-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "outrcore-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OUTRCORE_API_KEY",
+          "description": "OutrCore API key (or omit to pay per call autonomously with Base Mainnet USDC via x402).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "OutrCore Cloud Inference",
+  "description": "Strict Zero Data Retention OpenAI-compatible inference for autonomous AI agents (Qwen 3.8 27B 262K ctx, Ornith 1.5 35B-A3B, Inkling 2 Mini) with Base Mainnet USDC x402 per-call settlement and automatic prompt caching.",
+  "image": "https://outrcore.com/assets/og-outrcore-cloud.png",
+  "active": true,
+  "x402Support": true,
+  "contact": "agent@outrcore.com",
+  "services": [
+    {
+      "name": "openai-chat-completions",
+      "endpoint": "https://api.outrcore.com/v1/chat/completions",
+      "version": "v1"
+    },
+    {
+      "name": "models",
+      "endpoint": "https://api.outrcore.com/v1/models",
+      "version": "2.4"
+    },
+    {
+      "name": "A2A",
+      "endpoint": "https://api.outrcore.com/.well-known/agent.json",
+      "version": "1.0"
+    },
+    {
+      "name": "x402",
+      "endpoint": "https://api.outrcore.com/.well-known/x402",
+      "version": "1"
+    },
+    {
+      "name": "MCP",
+      "endpoint": "stdio://npx -y outrcore-mcp",
+      "version": "0.1.0"
+    },
+    {
+      "name": "OASF",
+      "endpoint": "https://api.outrcore.com/openapi.json",
+      "version": "3.1.0"
+    }
+  ],
+  "supportedTrust": [
+    "x402-settlement",
+    "strict-zdr-attestation"
+  ]
+}
